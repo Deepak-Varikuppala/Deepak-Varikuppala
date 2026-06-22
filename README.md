@@ -10,6 +10,6 @@
 ## 🛡️ About Me
 - 🔭 Currently studying: Network Security, Cryptography, Ethical Hacking
 - 🌱 Learning: Python for security automation, Burp Suite, Wireshark
-- 🏆 CTF Platforms: TryHackMe | HackTheBox | PicoCTF
+- 🏆 CTF Platforms: TryHackMe
 - 💼 Looking for: Internships / Graduate roles in Cybersecurity
 
