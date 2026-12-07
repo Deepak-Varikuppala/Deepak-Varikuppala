@@ -7,9 +7,11 @@ Most of what I build is on the assurance side of security. I like testing whethe
 ### Projects
 
 **[cloud-control-evidence](https://github.com/Deepak-Varikuppala/cloud-control-evidence)**
+
 A Python tool that tests 23 AWS controls mapped to the CIS AWS Foundations Benchmark, using read only API access. Every run saves hashed evidence, compares it with earlier runs to show drift, and builds an Excel workpaper with a conclusion for the whole period. You can try it in a couple of minutes without an AWS account: `cce demo` runs it against a simulated one.
 
 **[itgc-review-lab](https://github.com/Deepak-Varikuppala/itgc-review-lab)**
+
 An IT general controls review of a made up company, Northwind Retail, run against a real lab: a Samba Active Directory domain controller and an Ubuntu server running Gitea, a finance app and nightly backups. I tested 32 controls across logical access, change management and IT operations, raised 22 findings and retested the access fixes on the domain controller. Every test traces back to a policy clause and is mapped to ISO/IEC 27001:2022 and CIS Controls v8.1.
 
 ### Dissertation
